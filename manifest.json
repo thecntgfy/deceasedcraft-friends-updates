@@ -3,10 +3,14 @@
   "unsup_manifest": "root-1",
   "versions": {
     "current": {
-      "name": "DeceasedCraft 5.10.16 + Backpack Side GUI",
-      "code": 2
+      "name": "DeceasedCraft 5.10.16 + Backpack Side GUI theme",
+      "code": 3
     },
     "history": [
+      {
+        "name": "DeceasedCraft 5.10.16 + Backpack Side GUI",
+        "code": 2
+      },
       {
         "name": "DeceasedCraft 5.10.16",
         "code": 1
