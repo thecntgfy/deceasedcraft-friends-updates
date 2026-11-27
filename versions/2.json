@@ -1,0 +1,14 @@
+{
+  "unsup_manifest": "update-1",
+  "hash_function": "SHA-2 256",
+  "changes": [
+    {
+      "path": "mods/backpack_side_gui-1.2.9-beta.jar",
+      "from_size": 0,
+      "from_hash": null,
+      "to_hash": "3e06283355b65b33d8d5b179c6eb95d6d92c63893c80ab10ca169861c3e1752c",
+      "to_size": 153731,
+      "url": "https://edge.forgecdn.net/files/8592/336/backpack_side_gui-1.2.9-beta.jar"
+    }
+  ]
+}
